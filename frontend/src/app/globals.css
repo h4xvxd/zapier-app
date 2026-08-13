@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Fix for empty url() error */
+.bg-\[url\(\)\] {
+  background-image: none;
+}
